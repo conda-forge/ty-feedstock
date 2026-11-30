@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.114"
+  version: "0.0.115"
 
 package:
   name: ty
@@ -11,7 +11,7 @@ package:
 source:
   # this also contains the ruff source code in contrast to https://github.com/astral-sh/ty/archive/refs/tags/${{ version }}.tar.gz
   url: https://github.com/astral-sh/ty/releases/download/${{ version }}/source.tar.gz
-  sha256: 79d8c51884b56ac9ffef087ae7e39d181175be8c89c0ee905ec2bcb8f1b4a87c
+  sha256: 75af5f69c9d9cf00681da60cb35fd2b0a11b6d2b20ecbb12b186af36b239ba42
 
 build:
   number: 0
